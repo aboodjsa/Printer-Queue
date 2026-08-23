@@ -1,22 +1,21 @@
 # Printer Queue Simulation
 
-## Overview
-This project simulates a **printer system** using a **queue data structure**. Print jobs are processed in the **First-In-First-Out (FIFO)** order, just like a real printer.  
+## Summary
+In this project, the simulation of **printer** is created using **queue** as the **data structure**. The print job is performed in the **First In First Out (FIFO)** sequence.
 
-The project includes:  
-- A **Queue** class with `enqueue`, `dequeue`, `peek`, and `isEmpty` methods.  
-- A **PrintJob** class representing each print job.  
-- A **PrinterQueue** class to manage the queue of print jobs.  
-- A **test simulation** showing adding, processing, and viewing print jobs.  
+The project contains the following elements: 
+- A **Queue** class including the `enqueue`, `dequeue`, `peek`, and `isEmpty` functions.  
+- A **PrintJob** class containing each print job. 
+- A **PrinterQueue** class used to control the queue of print jobs.
+- A **test simulation** that illustrates adding, processing and viewing of print jobs. 
 
 ---
 
-## Features
-- Add new print jobs to the queue.  
-- Process jobs in the order they were added.  
-- View the current printer queue.  
-- Works for multiple print jobs.  
-
+## Functionality
+- Adding new print jobs to the queue.
+- Processing of jobs according to their order of addition.
+- Viewing the current printer queue.
+- Support multiple print jobs.
 ---
 
 ## Classes
@@ -32,25 +31,25 @@ The project includes:
 
 ### `PrintJob`
 - Represents a **print job**.
-- Properties:
-  - `name` — Employee or job name.
-  - `pages` — Number of pages.
-- Method:
-  - `toString()` — Return a string representation of the job.
+- Attributes:
+  - `name` — Name of employee or job.
+  - `pages` — Pages number.
+- Function:
+  - `toString()` — Returns string representation of the job.
 
 ### `PrinterQueue`
-- Manages the **queue of print jobs**.
-- Methods:
-  - `addJob(name, pages)` — Add a new job.
-  - `processJob()` — Process the first job in the queue.
-  - `printQueue()` — Print all jobs currently in the queue.
+- Represents the **printer queue** of jobs.
+- Functions:
+  - `addJob(name, pages)` — Adds a new job.
+  - `processJob()` — Processes the first job in the queue.
+  - `printQueue()` — Prints all jobs in the current queue.
 
 ---
 
 ## How to Run
-1. Clone or download the repository.
-2. Open the project folder in your terminal.
-3. Run the simulation using **Node.js**:
+1. Clone or download the project repository.
+2. Navigate to the project directory using your terminal.
+3. Run the simulation with **Node.js**:
 
 ```bash
 node printerQueue.js
